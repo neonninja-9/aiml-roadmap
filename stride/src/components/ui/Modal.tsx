@@ -28,7 +28,7 @@ export function Modal({ open, onClose, children, title }: ModalProps) {
   return (
     <dialog
       ref={dialogRef}
-      className="fixed inset-0 z-[100] w-full max-w-2xl bg-paper-100 p-0 rounded-lg paper-shadow backdrop:bg-primary/40 backdrop:backdrop-blur-sm open:animate-fade-in-up"
+      className="fixed inset-0 m-auto z-[100] w-full max-w-2xl bg-paper-100 p-0 rounded-lg paper-shadow backdrop:bg-primary/40 backdrop:backdrop-blur-sm open:animate-fade-in-up"
       onClose={onClose}
       onClick={(e) => {
         if (e.target === dialogRef.current) onClose();

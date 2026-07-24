@@ -46,6 +46,24 @@ export default function RoadmapPage() {
   });
 
   return (
+    <>
+      <PageHeader
+        title="Visual Roadmap"
+        subtitle="Every milestone on one map."
+      />
+
+      {sorted.length > 0 ? (
+        <Timeline>
+          {sorted.slice(0, 20).map((ms) => (
+            <TimelineNode key={ms.id} milestone={ms} />
+          ))}
+        </Timeline>
+      ) : (
+        <EmptyState
+          message="Your roadmap is empty — add milestones to your goals to see them here."
+          icon="map"
+        />
+      )}
     </>
   );
 }

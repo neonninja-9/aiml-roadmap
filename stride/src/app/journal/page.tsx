@@ -1,6 +1,5 @@
 "use client";
 
-
 import { PageHeader } from "@/components/layout/PageHeader";
 import { JournalEntryCard } from "@/components/journal/JournalEntryCard";
 import { JournalForm } from "@/components/journal/JournalForm";
@@ -34,6 +33,40 @@ export default function JournalPage() {
   );
 
   return (
+    <>
+      <PageHeader
+        title="Journal"
+        subtitle="Write it down, let it out."
+      >
+        <Button onClick={openJournalForm}>
+          <MaterialIcon icon="edit" size="sm" />
+          New Entry
+        </Button>
+      </PageHeader>
+
+      {sorted.length > 0 ? (
+        <div className="columns-1 md:columns-2 gap-8 space-y-8">
+          {sorted.map((entry, i) => (
+            <div
+              key={entry.id}
+              className="break-inside-avoid animate-fade-in-up"
+              style={{ animationDelay: `${i * 80}ms` }}
+            >
+              <JournalEntryCard
+                entry={entry}
+                rotation={ENTRY_ROTATIONS[i % ENTRY_ROTATIONS.length]}
+              />
+            </div>
+          ))}
+        </div>
+      ) : (
+        <EmptyState
+          message="Your journal is waiting for its first entry..."
+          icon="auto_stories"
+        />
+      )}
+
+      <JournalForm />
     </>
   );
 }

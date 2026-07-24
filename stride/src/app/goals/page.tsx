@@ -33,6 +33,30 @@ export default function GoalsBoardPage() {
   }
 
   return (
+    <>
+      <PageHeader
+        title="Goals Board"
+        subtitle={`"What gets measured, gets managed."`}
+      >
+        <Button onClick={() => openGoalForm()}>
+          <MaterialIcon icon="add" size="sm" />
+          New Goal
+        </Button>
+      </PageHeader>
+
+      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        {activeGoals.map((goal, i) => (
+          <div key={goal.id} className="animate-fade-in-up" style={{ animationDelay: `${i * 80}ms` }}>
+            <GoalCard
+              goal={goal}
+              rotation={CARD_ROTATIONS[i % CARD_ROTATIONS.length]}
+              withWashiTape={i % 4 === 0}
+            />
+          </div>
+        ))}
+        <div className="animate-fade-in-up" style={{ animationDelay: `${activeGoals.length * 80}ms` }}>
+          <QuickAddCard />
+        </div>
       </div>
     </>
   );

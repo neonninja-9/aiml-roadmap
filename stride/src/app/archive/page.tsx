@@ -1,7 +1,6 @@
 "use client";
 
 import { useMemo } from "react";
-
 import { PageHeader } from "@/components/layout/PageHeader";
 import { ArchiveCard } from "@/components/archive/ArchiveCard";
 import { EmptyState } from "@/components/ui/EmptyState";
@@ -51,6 +50,42 @@ export default function ArchivePage() {
   }
 
   return (
+    <>
+      <PageHeader
+        title="Archive"
+        subtitle="Completed and shelved goals — every one a lesson."
+      />
+
+      {byYear.length > 0 ? (
+        <div className="space-y-16">
+          {byYear.map(({ year, goals }) => (
+            <section key={year}>
+              <h3 className="text-headline-sm text-ink-300 mb-8 font-mono-label">
+                {year}
+              </h3>
+              <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                {goals.map((goal, i) => (
+                  <div
+                    key={goal.id}
+                    className="animate-fade-in-up"
+                    style={{ animationDelay: `${i * 80}ms` }}
+                  >
+                    <ArchiveCard
+                      goal={goal}
+                      rotation={CARD_ROTATIONS[i % CARD_ROTATIONS.length]}
+                    />
+                  </div>
+                ))}
+              </div>
+            </section>
+          ))}
+        </div>
+      ) : (
+        <EmptyState
+          message="Nothing in the archive yet — completed goals will appear here."
+          icon="inventory_2"
+        />
+      )}
     </>
   );
 }
