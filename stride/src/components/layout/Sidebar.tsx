@@ -15,6 +15,7 @@ const MAIN_NAV = [
 const FOOTER_NAV = [
   { href: "/settings", icon: "settings", label: "Settings" },
   { href: "/archive", icon: "inventory_2", label: "Archive" },
+  { href: "/about", icon: "face", label: "About" },
 ];
 
 export function Sidebar() {

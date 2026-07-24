@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { MaterialIcon } from "@/components/ui/MaterialIcon";
 
 export function MobileHeader() {
@@ -10,6 +11,9 @@ export function MobileHeader() {
         <button className="text-on-surface-variant hover:text-primary transition-colors">
           <MaterialIcon icon="search" />
         </button>
+        <Link href="/about" className="text-on-surface-variant hover:text-primary transition-colors flex items-center">
+          <MaterialIcon icon="face" />
+        </Link>
         <button className="text-on-surface-variant hover:text-primary transition-colors">
           <MaterialIcon icon="notifications" />
         </button>
