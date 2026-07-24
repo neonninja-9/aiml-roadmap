@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Weekly Review - Chronicle Journal</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;500;600;700&amp;family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&amp;family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&amp;family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "on-tertiary-container": "#8a8c93",
+                      "surface-tint": "#665d51",
+                      "secondary": "#685d4c",
+                      "secondary-fixed-dim": "#d4c4b0",
+                      "ink-300": "#9C927A",
+                      "tertiary": "#0d1016",
+                      "secondary-fixed": "#f1e0cb",
+                      "primary-fixed": "#eee0d1",
+                      "secondary-container": "#f1e0cb",
+                      "on-secondary-fixed": "#221a0d",
+                      "tertiary-fixed": "#e1e2ea",
+                      "surface-variant": "#e6e1df",
+                      "on-tertiary-fixed": "#191c21",
+                      "on-primary-fixed": "#211b11",
+                      "surface-container-lowest": "#ffffff",
+                      "surface-dim": "#ded9d7",
+                      "surface-bright": "#fef8f6",
+                      "outline": "#7d766d",
+                      "on-error": "#ffffff",
+                      "accent-mustard": "#C99A2E",
+                      "surface": "#fef8f6",
+                      "tertiary-fixed-dim": "#c4c6ce",
+                      "accent-rust": "#B5502F",
+                      "stamp-red": "#A6362C",
+                      "on-surface": "#1d1b1a",
+                      "on-tertiary-fixed-variant": "#44474d",
+                      "tertiary-container": "#22252b",
+                      "on-background": "#1d1b1a",
+                      "background": "#fef8f6",
+                      "on-secondary-fixed-variant": "#504536",
+                      "paper-100": "#F5EFE1",
+                      "primary-fixed-dim": "#d1c5b5",
+                      "outline-variant": "#cec5bb",
+                      "inverse-surface": "#32302f",
+                      "inverse-on-surface": "#f5f0ed",
+                      "on-primary": "#ffffff",
+                      "on-primary-fixed-variant": "#4e453a",
+                      "paper-200": "#EBE1CC",
+                      "on-tertiary": "#ffffff",
+                      "on-secondary-container": "#6e6352",
+                      "paper-50": "#FBF7EF",
+                      "accent-teal": "#2E6E6A",
+                      "surface-container": "#f2edea",
+                      "surface-container-low": "#f8f2f0",
+                      "paper-aged": "#E8DCC0",
+                      "primary-container": "#2b241a",
+                      "on-primary-container": "#968b7d",
+                      "accent-plum": "#6B4470",
+                      "error": "#ba1a1a",
+                      "surface-container-highest": "#e6e1df",
+                      "on-error-container": "#93000a",
+                      "error-container": "#ffdad6",
+                      "primary": "#150f07",
+                      "on-secondary": "#ffffff",
+                      "accent-forest": "#3F5A44",
+                      "surface-container-high": "#ece7e5",
+                      "inverse-primary": "#d1c5b5",
+                      "on-surface-variant": "#4c463e"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.125rem",
+                      "lg": "0.25rem",
+                      "xl": "0.5rem",
+                      "full": "0.75rem"
+              },
+              "spacing": {
+                      "gutter": "24px",
+                      "section-gap-md": "64px",
+                      "section-gap-lg": "96px",
+                      "margin-desktop": "64px",
+                      "base": "8px"
+              },
+              "fontFamily": {
+                      "headline-lg-mobile": [
+                              "Libre Caslon Text"
+                      ],
+                      "headline-sm": [
+                              "Libre Caslon Text"
+                      ],
+                      "headline-lg": [
+                              "Libre Caslon Text"
+                      ],
+                      "label-mono": [
+                              "JetBrains Mono"
+                      ],
+                      "body-md": [
+                              "DM Sans"
+                      ],
+                      "headline-md": [
+                              "Libre Caslon Text"
+                      ],
+                      "handwritten-note": [
+                              "Caveat"
+                      ],
+                      "body-lg": [
+                              "DM Sans"
+                      ]
+              },
+              "fontSize": {
+                      "headline-lg-mobile": [
+                              "32px",
+                              {
+                                      "lineHeight": "1.2",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "headline-sm": [
+                              "24px",
+                              {
+                                      "lineHeight": "1.3",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "headline-lg": [
+                              "48px",
+                              {
+                                      "lineHeight": "1.1",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "label-mono": [
+                              "14px",
+                              {
+                                      "lineHeight": "1.2",
+                                      "letterSpacing": "0.02em",
+                                      "fontWeight": "500"
+                              }
+                      ],
+                      "body-md": [
+                              "16px",
+                              {
+                                      "lineHeight": "1.5",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "headline-md": [
+                              "32px",
+                              {
+                                      "lineHeight": "1.2",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "handwritten-note": [
+                              "20px",
+                              {
+                                      "lineHeight": "1.2",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "body-lg": [
+                              "18px",
+                              {
+                                      "lineHeight": "1.6",
+                                      "fontWeight": "400"
+                              }
+                      ]
+              }
+      },
+          },
+        }
+    </script>
+<style>
+        body {
+            background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)' opacity='0.05'/%3E%3C/svg%3E");
+            background-color: #FBF7EF; /* paper-50 */
+        }
+        
+        .paper-card {
+            background-color: #F5EFE1; /* paper-100 */
+            box-shadow: 0 4px 6px -1px rgba(13, 16, 22, 0.05), 0 2px 4px -1px rgba(13, 16, 22, 0.03);
+            border: 1px solid #EBE1CC; /* paper-200 */
+            transform: rotate(-0.5deg);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        
+        .paper-card:hover {
+            transform: rotate(0deg) translateY(-2px);
+            box-shadow: 0 10px 15px -3px rgba(13, 16, 22, 0.08), 0 4px 6px -2px rgba(13, 16, 22, 0.04);
+        }
+
+        .lined-input {
+            background: transparent;
+            border: none;
+            border-bottom: 1px solid #9C927A; /* ink-300 */
+            border-radius: 0;
+            padding: 8px 0;
+        }
+
+        .lined-input:focus {
+            outline: none;
+            border-bottom: 2px solid #150f07; /* primary */
+            box-shadow: none;
+        }
+
+        .wavy-underline {
+            text-decoration: underline;
+            text-decoration-style: wavy;
+            text-decoration-color: #C99A2E; /* accent-mustard */
+        }
+        
+        .stamp-overlay {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            color: #A6362C; /* stamp-red */
+            font-size: 3rem;
+            transform: rotate(15deg);
+            opacity: 0.8;
+            pointer-events: none;
+            mix-blend-mode: multiply;
+        }
+
+        /* Stepper transitions */
+        .step-container {
+            display: none;
+            animation: fadeIn 0.5s ease-in-out;
+        }
+        .step-container.active {
+            display: block;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body class="text-on-surface font-body-md min-h-screen flex flex-col relative overflow-x-hidden selection:bg-secondary-fixed selection:text-on-secondary-fixed">
+<!-- Note: TopAppBar suppressed as this is a focused, linear flow (Weekly Review) -->
+<main class="flex-grow flex flex-col items-center justify-center w-full px-gutter md:px-margin-desktop py-section-gap-md max-w-[1180px] mx-auto">
+<!-- Progress Indicator -->
+<div class="w-full max-w-3xl mb-12 flex items-center justify-between relative">
+<div class="absolute top-1/2 left-0 w-full h-px bg-outline-variant -z-10 transform -translate-y-1/2"></div>
+<div class="flex flex-col items-center gap-2 bg-paper-50 px-2" id="nav-step-1">
+<div class="w-8 h-8 rounded-full bg-primary text-on-primary flex items-center justify-center font-label-mono text-label-mono border-2 border-primary transition-colors">1</div>
+<span class="font-label-mono text-label-mono text-primary">Progress</span>
+</div>
+<div class="flex flex-col items-center gap-2 bg-paper-50 px-2" id="nav-step-2">
+<div class="w-8 h-8 rounded-full bg-paper-50 text-outline flex items-center justify-center font-label-mono text-label-mono border-2 border-outline transition-colors">2</div>
+<span class="font-label-mono text-label-mono text-outline">Friction</span>
+</div>
+<div class="flex flex-col items-center gap-2 bg-paper-50 px-2" id="nav-step-3">
+<div class="w-8 h-8 rounded-full bg-paper-50 text-outline flex items-center justify-center font-label-mono text-label-mono border-2 border-outline transition-colors">3</div>
+<span class="font-label-mono text-label-mono text-outline">Intention</span>
+</div>
+</div>
+<!-- Step 1: Progress (What moved forward?) -->
+<div class="step-container active w-full max-w-3xl" id="step-1">
+<div class="paper-card p-8 md:p-12 relative overflow-hidden">
+<h1 class="font-headline-lg text-headline-lg text-primary mb-2 hidden md:block">What moved <span class="wavy-underline">forward?</span></h1>
+<h1 class="font-headline-lg-mobile text-headline-lg-mobile text-primary mb-2 md:hidden">What moved <span class="wavy-underline">forward?</span></h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-10">Reviewing completed milestones from Oct 16 – Oct 22.</p>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-12">
+<!-- Stat Card 1 -->
+<div class="border-l-4 border-accent-mustard bg-paper-50 p-6 flex flex-col gap-4 relative group">
+<div class="flex justify-between items-start">
+<span class="font-label-mono text-label-mono text-on-surface-variant uppercase tracking-wider">Milestones Met</span>
+<span class="material-symbols-outlined text-outline" data-icon="task_alt">task_alt</span>
+</div>
+<div class="font-label-mono text-[48px] leading-none text-primary font-bold">12</div>
+<p class="font-handwritten-note text-handwritten-note text-secondary mt-2">Solid progress on Phase 1.</p>
+<div class="stamp-overlay hidden group-hover:block">
+<span class="material-symbols-outlined" data-icon="approval" style="font-variation-settings: 'FILL' 1;">approval</span>
+</div>
+</div>
+<!-- Stat Card 2 -->
+<div class="border-l-4 border-accent-teal bg-paper-50 p-6 flex flex-col gap-4">
+<div class="flex justify-between items-start">
+<span class="font-label-mono text-label-mono text-on-surface-variant uppercase tracking-wider">Deep Work Hours</span>
+<span class="material-symbols-outlined text-outline" data-icon="hourglass_empty">hourglass_empty</span>
+</div>
+<div class="font-label-mono text-[48px] leading-none text-primary font-bold">24.5</div>
+<p class="font-handwritten-note text-handwritten-note text-secondary mt-2">Consistent focus blocks.</p>
+</div>
+</div>
+<div class="flex justify-end mt-8">
+<button class="bg-primary text-on-primary px-8 py-3 font-label-mono text-label-mono hover:bg-on-surface transition-colors flex items-center gap-2" onclick="nextStep(2)">
+                        Next Sheet
+                        <span class="material-symbols-outlined text-sm" data-icon="arrow_forward">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Step 2: Friction (What's stuck?) -->
+<div class="step-container w-full max-w-3xl" id="step-2">
+<div class="paper-card p-8 md:p-12 relative" style="transform: rotate(0.5deg);">
+<h1 class="font-headline-lg text-headline-lg text-primary mb-2 hidden md:block">What's feeling <span class="wavy-underline" style="text-decoration-color: #B5502F;">stuck?</span></h1>
+<h1 class="font-headline-lg-mobile text-headline-lg-mobile text-primary mb-2 md:hidden">What's feeling <span class="wavy-underline" style="text-decoration-color: #B5502F;">stuck?</span></h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-10">Identify the friction points hindering momentum.</p>
+<div class="space-y-8">
+<div>
+<label class="block font-label-mono text-label-mono text-primary mb-2 flex items-center gap-2" for="friction-1">
+<span class="material-symbols-outlined text-accent-rust text-sm" data-icon="warning">warning</span>
+                            Major Roadblock
+                        </label>
+<textarea class="w-full lined-input font-body-md text-body-md text-primary resize-none placeholder-outline" id="friction-1" placeholder="E.g., Waiting on external approval for the design assets..." rows="3"></textarea>
+</div>
+<div>
+<label class="block font-label-mono text-label-mono text-primary mb-2 flex items-center gap-2" for="friction-2">
+<span class="material-symbols-outlined text-outline text-sm" data-icon="trending_down">trending_down</span>
+                            Energy Drain
+                        </label>
+<textarea class="w-full lined-input font-body-md text-body-md text-primary resize-none placeholder-outline" id="friction-2" placeholder="E.g., Too many context switches on Tuesday..." rows="2"></textarea>
+</div>
+</div>
+<div class="flex justify-between mt-12">
+<button class="border-2 border-primary text-primary px-8 py-3 font-label-mono text-label-mono hover:bg-paper-200 transition-colors flex items-center gap-2" onclick="prevStep(1)">
+<span class="material-symbols-outlined text-sm" data-icon="arrow_back">arrow_back</span>
+                        Previous
+                    </button>
+<button class="bg-primary text-on-primary px-8 py-3 font-label-mono text-label-mono hover:bg-on-surface transition-colors flex items-center gap-2" onclick="nextStep(3)">
+                        Next Sheet
+                        <span class="material-symbols-outlined text-sm" data-icon="arrow_forward">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Step 3: Intention (Next actions) - Added for completeness based on UI pattern -->
+<div class="step-container w-full max-w-3xl" id="step-3">
+<div class="paper-card p-8 md:p-12 relative" style="transform: rotate(-0.2deg);">
+<h1 class="font-headline-lg text-headline-lg text-primary mb-2 hidden md:block">Set the <span class="wavy-underline" style="text-decoration-color: #2E6E6A;">Intention</span></h1>
+<h1 class="font-headline-lg-mobile text-headline-lg-mobile text-primary mb-2 md:hidden">Set the <span class="wavy-underline" style="text-decoration-color: #2E6E6A;">Intention</span></h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-10">Define clear focus areas for the upcoming week.</p>
+<div class="bg-paper-50 p-6 border-l-4 border-accent-teal mb-8">
+<p class="font-handwritten-note text-handwritten-note text-primary">"Clarity precedes success."</p>
+</div>
+<div class="space-y-4">
+<div class="flex items-center gap-4 border-b border-ink-300 pb-2">
+<span class="material-symbols-outlined text-outline cursor-pointer hover:text-primary transition-colors" data-icon="check_box_outline_blank">check_box_outline_blank</span>
+<input class="w-full bg-transparent border-none focus:ring-0 font-body-md text-primary placeholder-outline p-0" placeholder="Primary objective for next week..." type="text"/>
+</div>
+<div class="flex items-center gap-4 border-b border-ink-300 pb-2">
+<span class="material-symbols-outlined text-outline cursor-pointer hover:text-primary transition-colors" data-icon="check_box_outline_blank">check_box_outline_blank</span>
+<input class="w-full bg-transparent border-none focus:ring-0 font-body-md text-primary placeholder-outline p-0" placeholder="Secondary objective..." type="text"/>
+</div>
+</div>
+<div class="flex justify-between mt-12">
+<button class="border-2 border-primary text-primary px-8 py-3 font-label-mono text-label-mono hover:bg-paper-200 transition-colors flex items-center gap-2" onclick="prevStep(2)">
+<span class="material-symbols-outlined text-sm" data-icon="arrow_back">arrow_back</span>
+                        Previous
+                    </button>
+<button class="bg-primary text-on-primary px-8 py-3 font-label-mono text-label-mono hover:bg-on-surface transition-colors flex items-center gap-2">
+                        Complete Review
+                        <span class="material-symbols-outlined text-sm" data-icon="done_all">done_all</span>
+</button>
+</div>
+</div>
+</div>
+</main>
+<script>
+        function updateNav(step) {
+            const steps = [1, 2, 3];
+            steps.forEach(s => {
+                const navItem = document.getElementById(`nav-step-${s}`);
+                const circle = navItem.querySelector('div');
+                const text = navItem.querySelector('span');
+                
+                if (s < step) {
+                    // Completed
+                    circle.className = "w-8 h-8 rounded-full bg-primary text-on-primary flex items-center justify-center font-label-mono text-label-mono border-2 border-primary transition-colors";
+                    circle.innerHTML = `<span class="material-symbols-outlined text-sm" data-icon="check">check</span>`;
+                    text.className = "font-label-mono text-label-mono text-primary";
+                } else if (s === step) {
+                    // Active
+                    circle.className = "w-8 h-8 rounded-full bg-primary text-on-primary flex items-center justify-center font-label-mono text-label-mono border-2 border-primary transition-colors";
+                    circle.innerHTML = s;
+                    text.className = "font-label-mono text-label-mono text-primary";
+                } else {
+                    // Upcoming
+                    circle.className = "w-8 h-8 rounded-full bg-paper-50 text-outline flex items-center justify-center font-label-mono text-label-mono border-2 border-outline transition-colors";
+                    circle.innerHTML = s;
+                    text.className = "font-label-mono text-label-mono text-outline";
+                }
+            });
+        }
+
+        function nextStep(step) {
+            document.querySelectorAll('.step-container').forEach(el => {
+                el.classList.remove('active');
+            });
+            document.getElementById(`step-${step}`).classList.add('active');
+            updateNav(step);
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        function prevStep(step) {
+            document.querySelectorAll('.step-container').forEach(el => {
+                el.classList.remove('active');
+            });
+            document.getElementById(`step-${step}`).classList.add('active');
+            updateNav(step);
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+    </script>
+</body></html>

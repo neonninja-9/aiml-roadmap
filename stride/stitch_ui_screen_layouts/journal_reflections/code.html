@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Chronicle Journal - My Entries</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&amp;family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&amp;family=JetBrains+Mono:wght@400;500&amp;family=Caveat:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "on-tertiary-container": "#8a8c93",
+                      "surface-tint": "#665d51",
+                      "secondary": "#685d4c",
+                      "secondary-fixed-dim": "#d4c4b0",
+                      "ink-300": "#9C927A",
+                      "tertiary": "#0d1016",
+                      "secondary-fixed": "#f1e0cb",
+                      "primary-fixed": "#eee0d1",
+                      "secondary-container": "#f1e0cb",
+                      "on-secondary-fixed": "#221a0d",
+                      "tertiary-fixed": "#e1e2ea",
+                      "surface-variant": "#e6e1df",
+                      "on-tertiary-fixed": "#191c21",
+                      "on-primary-fixed": "#211b11",
+                      "surface-container-lowest": "#ffffff",
+                      "surface-dim": "#ded9d7",
+                      "surface-bright": "#fef8f6",
+                      "outline": "#7d766d",
+                      "on-error": "#ffffff",
+                      "accent-mustard": "#C99A2E",
+                      "surface": "#fef8f6",
+                      "tertiary-fixed-dim": "#c4c6ce",
+                      "accent-rust": "#B5502F",
+                      "stamp-red": "#A6362C",
+                      "on-surface": "#1d1b1a",
+                      "on-tertiary-fixed-variant": "#44474d",
+                      "tertiary-container": "#22252b",
+                      "on-background": "#1d1b1a",
+                      "background": "#fef8f6",
+                      "on-secondary-fixed-variant": "#504536",
+                      "paper-100": "#F5EFE1",
+                      "primary-fixed-dim": "#d1c5b5",
+                      "outline-variant": "#cec5bb",
+                      "inverse-surface": "#32302f",
+                      "inverse-on-surface": "#f5f0ed",
+                      "on-primary": "#ffffff",
+                      "on-primary-fixed-variant": "#4e453a",
+                      "paper-200": "#EBE1CC",
+                      "on-tertiary": "#ffffff",
+                      "on-secondary-container": "#6e6352",
+                      "paper-50": "#FBF7EF",
+                      "accent-teal": "#2E6E6A",
+                      "surface-container": "#f2edea",
+                      "surface-container-low": "#f8f2f0",
+                      "paper-aged": "#E8DCC0",
+                      "primary-container": "#2b241a",
+                      "on-primary-container": "#968b7d",
+                      "accent-plum": "#6B4470",
+                      "error": "#ba1a1a",
+                      "surface-container-highest": "#e6e1df",
+                      "on-error-container": "#93000a",
+                      "error-container": "#ffdad6",
+                      "primary": "#150f07",
+                      "on-secondary": "#ffffff",
+                      "accent-forest": "#3F5A44",
+                      "surface-container-high": "#ece7e5",
+                      "inverse-primary": "#d1c5b5",
+                      "on-surface-variant": "#4c463e"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.125rem",
+                      "lg": "0.25rem",
+                      "xl": "0.5rem",
+                      "full": "0.75rem"
+              },
+              "spacing": {
+                      "gutter": "24px",
+                      "section-gap-md": "64px",
+                      "section-gap-lg": "96px",
+                      "margin-desktop": "64px",
+                      "base": "8px"
+              },
+              "fontFamily": {
+                      "headline-lg-mobile": [
+                              "Libre Caslon Text"
+                      ],
+                      "headline-sm": [
+                              "Libre Caslon Text"
+                      ],
+                      "headline-lg": [
+                              "Libre Caslon Text"
+                      ],
+                      "label-mono": [
+                              "JetBrains Mono"
+                      ],
+                      "body-md": [
+                              "DM Sans"
+                      ],
+                      "headline-md": [
+                              "Libre Caslon Text"
+                      ],
+                      "handwritten-note": [
+                              "Caveat"
+                      ],
+                      "body-lg": [
+                              "DM Sans"
+                      ]
+              },
+              "fontSize": {
+                      "headline-lg-mobile": [
+                              "32px",
+                              {
+                                      "lineHeight": "1.2",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "headline-sm": [
+                              "24px",
+                              {
+                                      "lineHeight": "1.3",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "headline-lg": [
+                              "48px",
+                              {
+                                      "lineHeight": "1.1",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "label-mono": [
+                              "14px",
+                              {
+                                      "lineHeight": "1.2",
+                                      "letterSpacing": "0.02em",
+                                      "fontWeight": "500"
+                              }
+                      ],
+                      "body-md": [
+                              "16px",
+                              {
+                                      "lineHeight": "1.5",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "headline-md": [
+                              "32px",
+                              {
+                                      "lineHeight": "1.2",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "handwritten-note": [
+                              "20px",
+                              {
+                                      "lineHeight": "1.2",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "body-lg": [
+                              "18px",
+                              {
+                                      "lineHeight": "1.6",
+                                      "fontWeight": "400"
+                              }
+                      ]
+              }
+      },
+          },
+        }
+    </script>
+<style>
+        body {
+            background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)' opacity='0.03'/%3E%3C/svg%3E");
+        }
+        .stamp-great {
+            border: 2px dashed #A6362C;
+            color: #A6362C;
+            transform: rotate(-5deg);
+            opacity: 0.8;
+            mask-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='f'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.5' numOctaves='2' result='noise'/%3E%3CfeColorMatrix type='matrix' values='1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 0 0 0 0.5 0' in='noise' result='coloredNoise'/%3E%3CfeComposite operator='in' in='SourceGraphic' in2='coloredNoise'/%3E%3C/filter%3E%3Crect width='100' height='100' fill='white' filter='url(%23f)'/%3E%3C/svg%3E");
+            -webkit-mask-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='f'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.5' numOctaves='2' result='noise'/%3E%3CfeColorMatrix type='matrix' values='1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 0 0 0 0.5 0' in='noise' result='coloredNoise'/%3E%3CfeComposite operator='in' in='SourceGraphic' in2='coloredNoise'/%3E%3C/filter%3E%3Crect width='100' height='100' fill='white' filter='url(%23f)'/%3E%3C/svg%3E");
+        }
+        .stamp-good {
+            border: 2px dashed #3F5A44;
+            color: #3F5A44;
+            transform: rotate(3deg);
+            opacity: 0.8;
+        }
+        .stamp-hard {
+            border: 2px dashed #6B4470;
+            color: #6B4470;
+            transform: rotate(-2deg);
+            opacity: 0.8;
+        }
+        .paper-shadow {
+            box-shadow: 0 4px 6px -1px rgba(21, 15, 7, 0.05), 0 2px 4px -1px rgba(21, 15, 7, 0.03);
+        }
+        .wavy-line {
+            background-image: url("data:image/svg+xml,%3Csvg width='100' height='10' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M0 5 Q 12.5 0, 25 5 T 50 5 T 75 5 T 100 5' fill='none' stroke='%239C927A' stroke-width='1'/%3E%3C/svg%3E");
+            background-repeat: repeat-x;
+            height: 10px;
+        }
+    </style>
+</head>
+<body class="bg-paper-50 text-on-surface min-h-screen flex flex-col md:flex-row">
+<!-- TopAppBar (Mobile) / SideNavBar (Desktop) -->
+<nav aria-label="Sidebar Navigation" class="hidden md:flex bg-paper-100 shadow-sm h-screen w-64 fixed left-0 top-0 flex flex-col p-gutter gap-base z-10">
+<div class="mb-8">
+<h1 class="font-headline-sm text-headline-sm font-bold text-primary">Chronicle</h1>
+<p class="font-label-mono text-label-mono text-on-surface-variant mt-1">Active Streak: 12 Days</p>
+</div>
+<a class="bg-paper-200 text-primary rounded-lg font-bold flex items-center gap-3 p-3 transition-all" href="#">
+<span class="material-symbols-outlined" data-weight="fill" style="font-variation-settings: 'FILL' 1;">dashboard</span>
+<span class="font-body-md text-body-md">Dashboard</span>
+</a>
+<a class="text-on-surface-variant hover:bg-paper-aged transition-all hover:-rotate-1 active:rotate-0 duration-150 rounded-lg flex items-center gap-3 p-3" href="#">
+<span class="material-symbols-outlined">timeline</span>
+<span class="font-body-md text-body-md">Visual Roadmap</span>
+</a>
+<a class="text-on-surface-variant hover:bg-paper-aged transition-all hover:-rotate-1 active:rotate-0 duration-150 rounded-lg flex items-center gap-3 p-3" href="#">
+<span class="material-symbols-outlined">assignment</span>
+<span class="font-body-md text-body-md">Goals Board</span>
+</a>
+<a class="text-on-surface-variant hover:bg-paper-aged transition-all hover:-rotate-1 active:rotate-0 duration-150 rounded-lg flex items-center gap-3 p-3" href="#">
+<span class="material-symbols-outlined">auto_awesome</span>
+<span class="font-body-md text-body-md">Vision Wall</span>
+</a>
+<div class="mt-auto flex flex-col gap-2">
+<a class="text-on-surface-variant hover:bg-paper-aged transition-all hover:-rotate-1 active:rotate-0 duration-150 rounded-lg flex items-center gap-3 p-3" href="#">
+<span class="material-symbols-outlined">settings</span>
+<span class="font-body-md text-body-md">Settings</span>
+</a>
+<a class="text-on-surface-variant hover:bg-paper-aged transition-all hover:-rotate-1 active:rotate-0 duration-150 rounded-lg flex items-center gap-3 p-3" href="#">
+<span class="material-symbols-outlined">inventory_2</span>
+<span class="font-body-md text-body-md">Archive</span>
+</a>
+</div>
+</nav>
+<!-- Mobile Top Nav -->
+<header class="md:hidden bg-paper-50 flex justify-between items-center w-full px-4 py-4 sticky top-0 z-10 border-b border-ink-300">
+<h1 class="font-headline-sm text-headline-sm font-bold text-primary">Chronicle</h1>
+<div class="flex gap-4 text-primary">
+<span class="material-symbols-outlined">notifications</span>
+<span class="material-symbols-outlined">search</span>
+</div>
+</header>
+<!-- Main Content Canvas -->
+<main class="flex-1 md:ml-64 w-full max-w-[1180px] mx-auto px-4 md:px-margin-desktop py-section-gap-md relative">
+<!-- Header & Primary Action -->
+<div class="flex flex-col md:flex-row justify-between items-start md:items-end mb-12 gap-6">
+<div>
+<h2 class="font-headline-lg-mobile md:font-headline-lg text-headline-lg-mobile md:text-headline-lg text-primary mb-2">My Journal</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant">A record of thoughts, progress, and reflections.</p>
+</div>
+<button class="bg-primary text-paper-50 font-label-mono text-label-mono px-6 py-3 rounded flex items-center gap-2 hover:bg-tertiary transition-colors paper-shadow">
+<span class="material-symbols-outlined text-sm">edit</span>
+                New Entry
+            </button>
+</div>
+<!-- Journal Feed (Asymmetric Grid) -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-8 items-start">
+<!-- Entry 1 -->
+<article class="col-span-1 md:col-span-8 bg-paper-100 p-8 md:p-12 paper-shadow relative transform rotate-[0.5deg]">
+<div class="absolute top-6 right-6 stamp-great rounded-full w-16 h-16 flex items-center justify-center font-label-mono text-[10px] font-bold uppercase tracking-widest border-[3px]">
+                    Great
+                </div>
+<header class="mb-6">
+<time class="font-label-mono text-label-mono text-ink-300 block mb-2">October 24, 2023</time>
+<a class="inline-flex items-center gap-2 bg-secondary-fixed text-on-secondary-fixed px-3 py-1 rounded-full font-label-mono text-[12px] hover:bg-secondary-fixed-dim transition-colors" href="#">
+<span class="material-symbols-outlined text-[14px]">flag</span>
+                        Related to: Marathon Training
+                    </a>
+</header>
+<div class="font-body-lg text-body-lg text-primary space-y-4 leading-relaxed">
+<p>Today's run felt surprisingly effortless. The weather was crisp, and I found a steady rhythm early on. I'm starting to see the payoff from the interval training over the past few weeks.</p>
+<p>I pushed a bit harder on the final hill and didn't feel completely winded at the top. It's a small victory, but it gives me confidence for the upcoming race.</p>
+</div>
+<div class="absolute -right-4 bottom-12 md:-right-12 md:bottom-24 transform rotate-12 text-accent-rust font-handwritten-note text-handwritten-note max-w-[150px]">
+                    Remember to stretch calves tonight!
+                </div>
+<div class="wavy-line mt-8 w-full opacity-50"></div>
+</article>
+<!-- Entry 2 -->
+<article class="col-span-1 md:col-span-10 md:col-start-2 bg-paper-100 p-8 md:p-12 paper-shadow relative transform -rotate-[1deg] mt-4 md:mt-12">
+<div class="absolute top-6 right-6 stamp-hard rounded-full w-16 h-16 flex items-center justify-center font-label-mono text-[10px] font-bold uppercase tracking-widest border-[3px]">
+                    Hard
+                </div>
+<header class="mb-6">
+<time class="font-label-mono text-label-mono text-ink-300 block mb-2">October 22, 2023</time>
+<a class="inline-flex items-center gap-2 bg-tertiary-fixed text-on-tertiary-fixed px-3 py-1 rounded-full font-label-mono text-[12px] hover:bg-tertiary-fixed-dim transition-colors" href="#">
+<span class="material-symbols-outlined text-[14px]">book</span>
+                        Related to: Read 20 Books
+                    </a>
+</header>
+<div class="font-body-lg text-body-lg text-primary space-y-4 leading-relaxed">
+<p>Struggling to focus on reading this week. Mind is too cluttered with work stuff. I tried sitting down for an hour tonight but only made it through a few pages before getting distracted.</p>
+<p>Maybe I need to switch genres or try reading earlier in the day when my brain isn't as fried.</p>
+</div>
+<div class="absolute -left-2 top-1/2 md:-left-16 transform -rotate-6 text-accent-plum font-handwritten-note text-handwritten-note max-w-[150px]">
+                    Try audiobooks for a bit?
+                </div>
+<div class="wavy-line mt-8 w-full opacity-50"></div>
+</article>
+<!-- Entry 3 -->
+<article class="col-span-1 md:col-span-8 md:col-start-4 bg-paper-100 p-8 md:p-12 paper-shadow relative transform rotate-[1.5deg] mt-4 md:mt-12">
+<div class="absolute top-6 right-6 stamp-good rounded-full w-16 h-16 flex items-center justify-center font-label-mono text-[10px] font-bold uppercase tracking-widest border-[3px]">
+                    Good
+                </div>
+<header class="mb-6">
+<time class="font-label-mono text-label-mono text-ink-300 block mb-2">October 20, 2023</time>
+</header>
+<div class="font-body-lg text-body-lg text-primary space-y-4 leading-relaxed">
+<p>A quiet Sunday. Spent most of the morning reorganizing the study. It's amazing how clearing physical space helps clear mental space. Feeling much more prepared for the week ahead.</p>
+</div>
+<div class="wavy-line mt-8 w-full opacity-50"></div>
+</article>
+</div>
+</main>
+</body></html>
